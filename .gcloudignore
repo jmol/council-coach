@@ -1,0 +1,23 @@
+# Ignore common development/build artifacts for GCloud deployments
+
+# Node modules (will be installed in Docker)
+**/node_modules
+
+# Build outputs (will be rebuilt in Docker)
+.git
+
+# Python cache
+**/__pycache__
+**/*.pyc
+**/venv
+
+# IDE and OS files
+**/.DS_Store
+**/.idea
+**/.vscode
+
+# Local database
+*.db
+
+# Don't ignore package-lock.json - it's needed for npm ci!
+!frontend/package-lock.json
